@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viajesaindia.in/sitemap.xml

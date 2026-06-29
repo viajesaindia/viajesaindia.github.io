@@ -1,0 +1,62 @@
+Options -MultiViews
+RewriteEngine On
+
+# Enforce the canonical HTTPS non-www domain.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.viajesaindia\.in$ [NC]
+RewriteRule ^ https://viajesaindia.in%{REQUEST_URI} [L,R=301]
+
+# Redirect legacy .html URLs to clean public URLs.
+RewriteRule ^index\.html$ / [L,R=301]
+RewriteRule ^about\.html$ /about-us/ [L,R=301]
+RewriteRule ^elements\.html$ /travel-in-india/ [L,R=301]
+RewriteRule ^services\.html$ /tours/ [L,R=301]
+RewriteRule ^contact\.html$ /contacto/ [L,R=301]
+RewriteRule ^triangulo-de-oro\.html$ /triangulo-de-oro/ [L,R=301]
+RewriteRule ^varanasi-triangulo-de-oro\.html$ /varanasi-triangulo-de-oro/ [L,R=301]
+RewriteRule ^viaje-espiritual-india\.html$ /viaje-espiritual-india/ [L,R=301]
+RewriteRule ^india-nepal\.html$ /india-nepal/ [L,R=301]
+RewriteRule ^rajasthan-taj-tiger-varanasi\.html$ /rajasthan-taj-tiger-varanasi/ [L,R=301]
+RewriteRule ^cachemira-leh-ladakh\.html$ /cachemira-leh-ladakh/ [L,R=301]
+RewriteRule ^sur-de-india\.html$ /sur-de-india/ [L,R=301]
+RewriteRule ^himachal-paradise\.html$ /himachal-paradise/ [L,R=301]
+RewriteRule ^shimla-kasol-manali\.html$ /shimla-kasol-manali/ [L,R=301]
+RewriteRule ^spiti-valley-tour\.html$ /spiti-valley-tour/ [L,R=301]
+RewriteRule ^privacy-policy\.html$ /privacy-policy/ [L,R=301]
+RewriteRule ^terms-and-conditions\.html$ /terms-and-conditions/ [L,R=301]
+RewriteRule ^thank-you\.html$ /thank-you/ [L,R=301]
+
+# Serve the clean URLs from the existing static files.
+RewriteRule ^about-us/?$ /about.html [L]
+RewriteRule ^travel-in-india/?$ /elements.html [L]
+RewriteRule ^tours/?$ /services.html [L]
+RewriteRule ^contacto/?$ /contact.html [L]
+RewriteRule ^triangulo-de-oro/?$ /triangulo-de-oro.html [L]
+RewriteRule ^varanasi-triangulo-de-oro/?$ /varanasi-triangulo-de-oro.html [L]
+RewriteRule ^viaje-espiritual-india/?$ /viaje-espiritual-india.html [L]
+RewriteRule ^india-nepal/?$ /india-nepal.html [L]
+RewriteRule ^rajasthan-taj-tiger-varanasi/?$ /rajasthan-taj-tiger-varanasi.html [L]
+RewriteRule ^cachemira-leh-ladakh/?$ /cachemira-leh-ladakh.html [L]
+RewriteRule ^sur-de-india/?$ /sur-de-india.html [L]
+RewriteRule ^himachal-paradise/?$ /himachal-paradise.html [L]
+RewriteRule ^shimla-kasol-manali/?$ /shimla-kasol-manali.html [L]
+RewriteRule ^spiti-valley-tour/?$ /spiti-valley-tour.html [L]
+RewriteRule ^privacy-policy/?$ /privacy-policy.html [L]
+RewriteRule ^terms-and-conditions/?$ /terms-and-conditions.html [L]
+RewriteRule ^thank-you/?$ /thank-you.html [L]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml
+</IfModule>

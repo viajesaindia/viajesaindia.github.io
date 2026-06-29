@@ -1,0 +1,81 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.viajesaindia.in" }],
+      "destination": "https://viajesaindia.in/$1",
+      "permanent": true
+    },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/about.html", "destination": "/about-us/", "permanent": true },
+    { "source": "/elements.html", "destination": "/travel-in-india/", "permanent": true },
+    { "source": "/services.html", "destination": "/tours/", "permanent": true },
+    { "source": "/contact", "destination": "/contacto/", "permanent": true },
+    { "source": "/contact/", "destination": "/contacto/", "permanent": true },
+    { "source": "/contact.html", "destination": "/contacto/", "permanent": true },
+    { "source": "/triangulo-de-oro.html", "destination": "/triangulo-de-oro/", "permanent": true },
+    { "source": "/varanasi-triangulo-de-oro.html", "destination": "/varanasi-triangulo-de-oro/", "permanent": true },
+    { "source": "/viaje-espiritual-india.html", "destination": "/viaje-espiritual-india/", "permanent": true },
+    { "source": "/india-nepal.html", "destination": "/india-nepal/", "permanent": true },
+    { "source": "/rajasthan-taj-tiger-varanasi.html", "destination": "/rajasthan-taj-tiger-varanasi/", "permanent": true },
+    { "source": "/cachemira-leh-ladakh.html", "destination": "/cachemira-leh-ladakh/", "permanent": true },
+    { "source": "/sur-de-india.html", "destination": "/sur-de-india/", "permanent": true },
+    { "source": "/himachal-paradise.html", "destination": "/himachal-paradise/", "permanent": true },
+    { "source": "/shimla-kasol-manali.html", "destination": "/shimla-kasol-manali/", "permanent": true },
+    { "source": "/spiti-valley-tour.html", "destination": "/spiti-valley-tour/", "permanent": true },
+    { "source": "/privacy-policy.html", "destination": "/privacy-policy/", "permanent": true },
+    { "source": "/terms-and-conditions.html", "destination": "/terms-and-conditions/", "permanent": true },
+    { "source": "/thank-you.html", "destination": "/thank-you/", "permanent": true },
+
+    { "source": "/about-us", "destination": "/about-us/", "permanent": true },
+    { "source": "/travel-in-india", "destination": "/travel-in-india/", "permanent": true },
+    { "source": "/tours", "destination": "/tours/", "permanent": true },
+    { "source": "/contacto", "destination": "/contacto/", "permanent": true },
+    { "source": "/triangulo-de-oro", "destination": "/triangulo-de-oro/", "permanent": true },
+    { "source": "/varanasi-triangulo-de-oro", "destination": "/varanasi-triangulo-de-oro/", "permanent": true },
+    { "source": "/viaje-espiritual-india", "destination": "/viaje-espiritual-india/", "permanent": true },
+    { "source": "/india-nepal", "destination": "/india-nepal/", "permanent": true },
+    { "source": "/rajasthan-taj-tiger-varanasi", "destination": "/rajasthan-taj-tiger-varanasi/", "permanent": true },
+    { "source": "/cachemira-leh-ladakh", "destination": "/cachemira-leh-ladakh/", "permanent": true },
+    { "source": "/sur-de-india", "destination": "/sur-de-india/", "permanent": true },
+    { "source": "/himachal-paradise", "destination": "/himachal-paradise/", "permanent": true },
+    { "source": "/shimla-kasol-manali", "destination": "/shimla-kasol-manali/", "permanent": true },
+    { "source": "/spiti-valley-tour", "destination": "/spiti-valley-tour/", "permanent": true },
+    { "source": "/privacy-policy", "destination": "/privacy-policy/", "permanent": true },
+    { "source": "/terms-and-conditions", "destination": "/terms-and-conditions/", "permanent": true },
+    { "source": "/thank-you", "destination": "/thank-you/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/about-us/", "destination": "/about.html" },
+    { "source": "/travel-in-india/", "destination": "/elements.html" },
+    { "source": "/tours/", "destination": "/services.html" },
+    { "source": "/contacto/", "destination": "/contact.html" },
+    { "source": "/triangulo-de-oro/", "destination": "/triangulo-de-oro.html" },
+    { "source": "/varanasi-triangulo-de-oro/", "destination": "/varanasi-triangulo-de-oro.html" },
+    { "source": "/viaje-espiritual-india/", "destination": "/viaje-espiritual-india.html" },
+    { "source": "/india-nepal/", "destination": "/india-nepal.html" },
+    { "source": "/rajasthan-taj-tiger-varanasi/", "destination": "/rajasthan-taj-tiger-varanasi.html" },
+    { "source": "/cachemira-leh-ladakh/", "destination": "/cachemira-leh-ladakh.html" },
+    { "source": "/sur-de-india/", "destination": "/sur-de-india.html" },
+    { "source": "/himachal-paradise/", "destination": "/himachal-paradise.html" },
+    { "source": "/shimla-kasol-manali/", "destination": "/shimla-kasol-manali.html" },
+    { "source": "/spiti-valley-tour/", "destination": "/spiti-valley-tour.html" },
+    { "source": "/privacy-policy/", "destination": "/privacy-policy.html" },
+    { "source": "/terms-and-conditions/", "destination": "/terms-and-conditions.html" },
+    { "source": "/thank-you/", "destination": "/thank-you.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com; object-src 'none'; upgrade-insecure-requests" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}
